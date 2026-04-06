@@ -1,0 +1,24 @@
+# Unity generated
+Library/
+Temp/
+Logs/
+Obj/
+Build/
+Builds/
+UserSettings/
+
+# Visual Studio
+*.sln
+*.csproj
+
+# APK
+*.apk
+*.aab
+
+# NRSDK / Plugins (reinstallable)
+Assets/NRSDK/
+Assets/NRSDK.meta
+Assets/Plugins/
+Assets/Plugins.meta
+
+# Git LFS tracked (binary assets)
